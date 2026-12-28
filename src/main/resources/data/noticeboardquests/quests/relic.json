@@ -1,0 +1,1059 @@
+{
+  "category": "RELIC",
+  "quests": [
+    {
+      "id": "relic_lesser_evasion",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Lucky Coin",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Lucky Coin",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_evasion",
+          "count": 1,
+          "label": "Lucky Coin"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_melee_crit_chance",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Dice of Fate",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Dice of Fate",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_melee_crit_chance",
+          "count": 1,
+          "label": "Dice of Fate"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_melee_crit_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Serrated Fang",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Serrated Fang",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_melee_crit_damage",
+          "count": 1,
+          "label": "Serrated Fang"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_proc_arcane_fire",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Spellfire Stone",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Spellfire Stone",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_proc_arcane_fire",
+          "count": 1,
+          "label": "Spellfire Stone"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_proc_crit_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Splintered Focus Crystal",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Splintered Focus Crystal",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_proc_crit_damage",
+          "count": 1,
+          "label": "Splintered Focus Crystal"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_proc_frost_healing",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Frozen Lotus",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Frozen Lotus",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_proc_frost_healing",
+          "count": 1,
+          "label": "Frozen Lotus"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_proc_spell_crit",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Scarab of Infinite Mysteries",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Scarab of Infinite Mysteries",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_proc_spell_crit",
+          "count": 1,
+          "label": "Scarab of Infinite Mysteries"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_roll",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Feather Talisman",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Feather Talisman",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_roll",
+          "count": 1,
+          "label": "Feather Talisman"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Meteorite Whetstone",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Meteorite Whetstone",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_damage",
+          "count": 1,
+          "label": "Meteorite Whetstone"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_dex",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Medal of Valor",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Medal of Valor",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_dex",
+          "count": 1,
+          "label": "Medal of Valor"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_health",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Everflowing Vial",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Everflowing Vial",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_health",
+          "count": 1,
+          "label": "Everflowing Vial"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_ranged",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Eagle Eye",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Eagle Eye",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_ranged",
+          "count": 1,
+          "label": "Eagle Eye"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_spell_haste",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Sorcerer's Chronograph",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Sorcerer's Chronograph",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_spell_haste",
+          "count": 1,
+          "label": "Sorcerer's Chronograph"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_spell_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Silver Crescent",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Silver Crescent",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_spell_power",
+          "count": 1,
+          "label": "Silver Crescent"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_medium_proc_arcane_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Arcane Orb",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Arcane Orb",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_arcane_power",
+          "count": 1,
+          "label": "Arcane Orb"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_attack_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Badge of Tenacity",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Badge of Tenacity",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_attack_damage",
+          "count": 1,
+          "label": "Badge of Tenacity"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_attack_speed",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Dragon Skull Trophy",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Dragon Skull Trophy",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_attack_speed",
+          "count": 1,
+          "label": "Dragon Skull Trophy"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_defense",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Titanium Nautilus Shell",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Titanium Nautilus Shell",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_defense",
+          "count": 1,
+          "label": "Titanium Nautilus Shell"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_evasion",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Monkey Talisman",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Monkey Talisman",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_evasion",
+          "count": 1,
+          "label": "Monkey Talisman"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_fire_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Fire Orb",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Fire Orb",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_fire_power",
+          "count": 1,
+          "label": "Fire Orb"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_frost_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Frost Orb",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Frost Orb",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_frost_power",
+          "count": 1,
+          "label": "Frost Orb"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_healing_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Holy Orb",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Holy Orb",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_healing_power",
+          "count": 1,
+          "label": "Holy Orb"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_ranged_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Golden Bowstring",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Golden Bowstring",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_ranged_damage",
+          "count": 1,
+          "label": "Golden Bowstring"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_spell_haste",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Hourglass of the Unraveller",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Hourglass of the Unraveller",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_spell_haste",
+          "count": 1,
+          "label": "Hourglass of the Unraveller"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_spell_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Crystal Skull",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Crystal Skull",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_spell_power",
+          "count": 1,
+          "label": "Crystal Skull"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_greater_healing_taken",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Ankh",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho thánh vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Ankh",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_healing_taken",
+          "count": 1,
+          "label": "Ankh"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_defense_block",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Sacred Wardstone",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho thánh vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Sacred Wardstone",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_defense_block",
+          "count": 1,
+          "label": "Sacred Wardstone"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_evasion_attack",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Captain's Hook",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Captain's Hook",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_evasion_attack",
+          "count": 1,
+          "label": "Captain's Hook"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_heal_cleanse",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Holy Water",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho thánh vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Holy Water",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_heal_cleanse",
+          "count": 1,
+          "label": "Holy Water"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_heal_danger",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Verdant Dragon Scale",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho di vật rồng hiếm có này.",
+      "objectiveText": "Giao nộp 1 Verdant Dragon Scale",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_heal_danger",
+          "count": 1,
+          "label": "Verdant Dragon Scale"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_melee_stun",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Blackjack",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Blackjack",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_melee_stun",
+          "count": 1,
+          "label": "Blackjack"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_ranged_levitate",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Updraft Arrow",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Updraft Arrow",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_ranged_levitate",
+          "count": 1,
+          "label": "Updraft Arrow"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_roll_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Thunderbird Feather",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Thunderbird Feather",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_roll_damage",
+          "count": 1,
+          "label": "Thunderbird Feather"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_shield_reset",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Etienne's Enigma",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Etienne's Enigma",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_shield_reset",
+          "count": 1,
+          "label": "Etienne's Enigma"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_spell_stun",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Malevolent Gaze",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Malevolent Gaze",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_spell_stun",
+          "count": 1,
+          "label": "Malevolent Gaze"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_proc_defense_danger",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Petrified Dragon Scale",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho di vật rồng hiếm có này.",
+      "objectiveText": "Giao nộp 1 Petrified Dragon Scale",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_proc_defense_danger",
+          "count": 1,
+          "label": "Petrified Dragon Scale"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_proc_physical_trance",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Sharpened Dragon Scale",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho di vật rồng hiếm có này.",
+      "objectiveText": "Giao nộp 1 Sharpened Dragon Scale",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_proc_physical_trance",
+          "count": 1,
+          "label": "Sharpened Dragon Scale"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_proc_spell_trance",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Twisted Dragon Scale",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho di vật rồng hiếm có này.",
+      "objectiveText": "Giao nộp 1 Twisted Dragon Scale",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_proc_spell_trance",
+          "count": 1,
+          "label": "Twisted Dragon Scale"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_superior_use_area_attack_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Horn of the White City",
+      "lore": "Bảo vật thượng hạng cực hiếm được giới sưu tầm săn đón.",
+      "objectiveText": "Giao nộp 1 Horn of the White City",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:superior_use_area_attack_damage",
+          "count": 1,
+          "label": "Horn of the White City"
+        }
+      ],
+      "rewards": [],
+      "xp": 650
+    },
+    {
+      "id": "relic_superior_use_area_defense_health",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Heart of the Beast",
+      "lore": "Bảo vật thượng hạng cực hiếm được giới sưu tầm săn đón.",
+      "objectiveText": "Giao nộp 1 Heart of the Beast",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:superior_use_area_defense_health",
+          "count": 1,
+          "label": "Heart of the Beast"
+        }
+      ],
+      "rewards": [],
+      "xp": 650
+    },
+    {
+      "id": "relic_superior_use_zone_healing_taken",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Glimmering Crystal Sliver",
+      "lore": "Bảo vật thượng hạng cực hiếm được giới sưu tầm săn đón.",
+      "objectiveText": "Giao nộp 1 Glimmering Crystal Sliver",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:superior_use_zone_healing_taken",
+          "count": 1,
+          "label": "Glimmering Crystal Sliver"
+        }
+      ],
+      "rewards": [],
+      "xp": 650
+    },
+    {
+      "id": "relic_superior_use_zone_spell_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Black Orb",
+      "lore": "Bảo vật thượng hạng cực hiếm được giới sưu tầm săn đón.",
+      "objectiveText": "Giao nộp 1 Black Orb",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:superior_use_zone_spell_power",
+          "count": 1,
+          "label": "Black Orb"
+        }
+      ],
+      "rewards": [],
+      "xp": 650
+    },
+    {
+      "id": "relic_jewelry_unique_attack_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Ring of Fury",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Ring of Fury",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_attack_ring",
+          "count": 1,
+          "label": "Ring of Fury"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_attack_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Amulet of Torture",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Amulet of Torture",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_attack_necklace",
+          "count": 1,
+          "label": "Amulet of Torture"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_dex_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Angelista's Revenge",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Angelista's Revenge",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_dex_ring",
+          "count": 1,
+          "label": "Angelista's Revenge"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_dex_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Chocker of Vile Intent",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Chocker of Vile Intent",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_dex_necklace",
+          "count": 1,
+          "label": "Chocker of Vile Intent"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_archer_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Thalassian Ranger Band",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Thalassian Ranger Band",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_archer_ring",
+          "count": 1,
+          "label": "Thalassian Ranger Band"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_archer_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Darnassian Strider Amulet",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Darnassian Strider Amulet",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_archer_necklace",
+          "count": 1,
+          "label": "Darnassian Strider Amulet"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_tank_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Juggernaut Band",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Juggernaut Band",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_tank_ring",
+          "count": 1,
+          "label": "Juggernaut Band"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_tank_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Sentinel's Amulet",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Sentinel's Amulet",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_tank_necklace",
+          "count": 1,
+          "label": "Sentinel's Amulet"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_arcane_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Ring of Subjugation",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Ring of Subjugation",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_arcane_ring",
+          "count": 1,
+          "label": "Ring of Subjugation"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_arcane_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Amulet of Unfettered Magics",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Amulet of Unfettered Magics",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_arcane_necklace",
+          "count": 1,
+          "label": "Amulet of Unfettered Magics"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_fire_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Sunflare Signet",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Sunflare Signet",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_fire_ring",
+          "count": 1,
+          "label": "Sunflare Signet"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_fire_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Pendant of Sunfire",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Pendant of Sunfire",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_fire_necklace",
+          "count": 1,
+          "label": "Pendant of Sunfire"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_frost_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Permafrost Stone",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Permafrost Stone",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_frost_ring",
+          "count": 1,
+          "label": "Permafrost Stone"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_frost_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Glacial Shard",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Glacial Shard",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_frost_necklace",
+          "count": 1,
+          "label": "Glacial Shard"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_healing_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Anett's Embrace",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Anett's Embrace",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_healing_ring",
+          "count": 1,
+          "label": "Anett's Embrace"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_healing_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Adria's Pendant",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Adria's Pendant",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_healing_necklace",
+          "count": 1,
+          "label": "Adria's Pendant"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_spell_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Ring of Omnipotence",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Ring of Omnipotence",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_spell_ring",
+          "count": 1,
+          "label": "Ring of Omnipotence"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_spell_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Pendant of Acumen",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Pendant of Acumen",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_spell_necklace",
+          "count": 1,
+          "label": "Pendant of Acumen"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_crit_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Ring of Suffering",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Ring of Suffering",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_crit_ring",
+          "count": 1,
+          "label": "Ring of Suffering"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_crit_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Necklace of Anguish",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Necklace of Anguish",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_crit_necklace",
+          "count": 1,
+          "label": "Necklace of Anguish"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    }
+  ]
+}

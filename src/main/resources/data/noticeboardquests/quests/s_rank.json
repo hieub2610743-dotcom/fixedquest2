@@ -1,0 +1,81 @@
+{
+  "rank": "S",
+  "quests": [
+    {
+      "id": "s_slay_void_blossom",
+      "category": "SLAY",
+      "rank": "S",
+      "title": "Diệt Trừ Void Blossom",
+      "lore": "Cổ hoa hư không trỗi dậy sâu dưới lòng đất. Triệu tập tổ đội để tiêu diệt trước khi rễ độc nuốt chửng cả vùng!",
+      "objectiveText": "Đánh bại Void Blossom (yêu cầu Party)",
+      "slayTargets": [
+        {
+          "entities": [
+            "bosses_of_mass_destruction:void_blossom"
+          ],
+          "count": 1,
+          "label": "Void Blossom"
+        }
+      ],
+      "rewards": [],
+      "xp": 800
+    },
+    {
+      "id": "s_slay_night_lich",
+      "category": "SLAY",
+      "rank": "S",
+      "title": "Hạ Gục Night Lich",
+      "lore": "Lão pháp sư bất tử giam cầm màn đêm trên đỉnh tháp cổ. Lệnh truy nã cấp Thần Thoại — chỉ tổ đội đủ bản lĩnh mới được nhận!",
+      "objectiveText": "Đánh bại Night Lich (yêu cầu Party)",
+      "slayTargets": [
+        {
+          "entities": [
+            "bosses_of_mass_destruction:lich"
+          ],
+          "count": 1,
+          "label": "Night Lich"
+        }
+      ],
+      "rewards": [],
+      "xp": 900
+    },
+    {
+      "id": "s_slay_nether_gauntlet",
+      "category": "SLAY",
+      "rank": "S",
+      "title": "Đập Tan Nether Gauntlet",
+      "lore": "Thiết quyền rực lửa canh giữ đấu trường hắc diệu thạch nơi Địa Ngục. Hãy phối hợp phá vỡ lớp giáp bất hoại của nó!",
+      "objectiveText": "Đánh bại Nether Gauntlet (yêu cầu Party)",
+      "slayTargets": [
+        {
+          "entities": [
+            "bosses_of_mass_destruction:gauntlet"
+          ],
+          "count": 1,
+          "label": "Nether Gauntlet"
+        }
+      ],
+      "rewards": [],
+      "xp": 1000
+    },
+    {
+      "id": "s_slay_obsidilith",
+      "category": "SLAY",
+      "rank": "S",
+      "title": "Trấn Áp Obsidilith",
+      "lore": "Trụ thạch cổ xưa ở The End mang năng lượng hủy diệt. Hội Mạo Hiểm trao thưởng Bạch Kim cho từng thành viên trở về!",
+      "objectiveText": "Đánh bại Obsidilith (yêu cầu Party)",
+      "slayTargets": [
+        {
+          "entities": [
+            "bosses_of_mass_destruction:obsidilith"
+          ],
+          "count": 1,
+          "label": "Obsidilith"
+        }
+      ],
+      "rewards": [],
+      "xp": 1200
+    }
+  ]
+}
